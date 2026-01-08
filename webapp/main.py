@@ -44,7 +44,7 @@ class ChecksumRequest(BaseModel):
 
 # Create a FastAPI endpoint that accepts a POST request with a JSON body containing a single field called "text" and returns a checksum of the text
 @app.post('/checksum')
-def checksum(body: Body):
+def checksum(body: ChecksumRequest):
     """
     Generate a checksum of the input text. Example POST request body:
 
